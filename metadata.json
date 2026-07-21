@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Transmisiones y Transcripciones - Congreso de Nayarit",
+  "description": "Organizador de transmisiones del Congreso de Nayarit por sesiones, comisiones y eventos de patio con transcripción, búsqueda por palabras clave y catálogo de diputados.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
